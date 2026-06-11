@@ -1,0 +1,99 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="关于我 | YourName"
+  description="了解 YourName 的专业背景、技术能力和服务理念。"
+>
+
+  <section class="about-hero">
+    <div class="container">
+      <h1 style="font-size:2.5rem;font-weight:800;margin-bottom:0.75rem;">关于我</h1>
+      <p style="color:var(--color-text-muted);font-size:1.1rem;">
+        专注于技术创业与个人品牌打造，致力于用技术解决真实商业问题。
+      </p>
+    </div>
+  </section>
+
+  <section style="padding:3rem 0;">
+    <div class="container about-grid">
+      <div>
+        <h2 style="font-size:1.75rem;font-weight:800;margin-bottom:1.5rem;">
+          从创意到上线，<br/>一站式技术服务
+        </h2>
+        <div style="display:flex;flex-direction:column;gap:1rem;color:var(--color-text-muted);line-height:1.7;">
+          <p>
+            我叫陈树锋，是一名拥有 5 年以上经验的全栈工程师。
+            曾任职于国内外多家科技公司，主导过多家企业级项目的架构设计与开发。
+          </p>
+          <p>
+            我热衷于将复杂的技术问题转化为优雅的解决方案，
+            帮助客户实现从 0 到 1 的产品落地，并持续优化性能与用户体验。
+          </p>
+          <p>
+            无论是初创公司还是成熟企业，我都能提供适合的技术方案，
+            助力您的业务在数字时代脱颖而出。
+          </p>
+        </div>
+        <a href="/contact" class="btn btn-primary" style="margin-top:1.5rem;">预约咨询 →</a>
+      </div>
+      <div class="about-photo">👨‍💻</div>
+    </div>
+  </section>
+
+  <section style="padding:2rem 0;">
+    <div class="container">
+      <div class="stats-grid">
+        <div>
+          <div class="stat-value">50+</div>
+          <div class="stat-label">完成项目</div>
+        </div>
+        <div>
+          <div class="stat-value">5+</div>
+          <div class="stat-label">年经验</div>
+        </div>
+        <div>
+          <div class="stat-value">30+</div>
+          <div class="stat-label">满意客户</div>
+        </div>
+        <div>
+          <div class="stat-value">100%</div>
+          <div class="stat-label">交付率</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:3rem 0;background:var(--color-bg-alt);">
+    <div class="container">
+      <h2 style="font-size:1.75rem;font-weight:800;text-align:center;margin-bottom:2rem;">技术栈</h2>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.75rem;">
+        {['React', 'Next.js', 'TypeScript', 'Rust', 'Node.js', 'PostgreSQL', 'Docker', 'AWS', 'Tailwind CSS', 'Figma'].map(tech => (
+          <span style="padding:0.5rem 1rem;background:white;border:1px solid var(--color-border);border-radius:var(--radius-md);font-size:0.9rem;font-weight:500;color:var(--color-text);">
+            {tech}
+          </span>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:4rem 0;">
+    <div class="container">
+      <h2 style="font-size:1.75rem;font-weight:800;text-align:center;margin-bottom:2.5rem;">工作理念</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;">
+        {[
+          { icon: '🎯', title: '追求卓越', desc: '不满足于"能用"，追求"好用"和"易用"。每个细节都经过精心打磨。' },
+          { icon: '💬', title: '透明沟通', desc: '定期同步进度，遇到问题及时沟通，确保项目始终在正确的轨道上推进。' },
+          { icon: '🚀', title: '持续创新', desc: '关注最新技术动态，不断优化工作流程，为客户提供最前沿的解决方案。' },
+        ].map((v) => (
+          <div class="card" style="padding:1.75rem;text-align:center;">
+            <div style="font-size:2.5rem;margin-bottom:1rem;">{v.icon}</div>
+            <h3 style="font-size:1.1rem;font-weight:700;margin-bottom:0.75rem;">{v.title}</h3>
+            <p style="color:var(--color-text-muted);font-size:0.9rem;line-height:1.6;">{v.desc}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

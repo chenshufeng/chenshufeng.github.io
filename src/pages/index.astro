@@ -1,0 +1,105 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="YourName | 全栈工程师"
+  description="全栈工程师，专注于为企业构建高性能、可扩展的现代 Web 应用。"
+>
+
+  <section class="hero">
+    <div class="container">
+      <div style="display:inline-block;margin-bottom:1rem;padding:0.4rem 0.9rem;background:var(--color-primary-light);color:var(--color-primary-dark);border-radius:999px;font-size:0.85rem;font-weight:600;">
+        开放合作中
+      </div>
+      <h1 class="hero-title">
+        打造<span>卓越</span>数字体验
+      </h1>
+      <p class="hero-desc">
+        我是一名全栈工程师，5 年+经验，专注于为企业构建<span style="color:var(--color-primary);font-weight:600;">高性能、可扩展</span>的现代 Web 应用。<br/>
+        从创意到上线，助力您的业务增长转化。
+      </p>
+      <div class="hero-actions">
+        <a href="/contact" class="btn btn-primary">开始合作 →</a>
+        <a href="#services" class="btn btn-secondary">了解服务</a>
+      </div>
+      <div class="stats">
+        <div><b>50+</b><span>完成项目</span></div>
+        <div><b>30+</b><span>满意客户</span></div>
+        <div><b>5+</b><span>年经验</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>我的核心优势</h2>
+        <p>从技术选型到上线运维，提供全流程专业服务</p>
+      </div>
+      <div class="bento">
+        <article class="card feature-card">
+          <div class="icon-wrap"><span>⚡</span></div>
+          <h3>极致性能</h3>
+          <p>专注性能优化，确保每个项目都获得 90+ Lighthouse 评分。</p>
+          <span class="chip">Lighthouse ≥ 90</span>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-wrap"><span>🧱</span></div>
+          <h3>现代技术栈</h3>
+          <p>React / Next.js / TypeScript / Rust，掌握前沿技术。</p>
+        </article>
+        <article class="card feature-card">
+          <div class="icon-wrap"><span>📈</span></div>
+          <h3>高可扩展性</h3>
+          <p>架构设计确保系统随业务增长而灵活扩展。</p>
+        </article>
+        <article class="card feature-card" style="grid-column: span 2;">
+          <div class="icon-wrap"><span>🛡️</span></div>
+          <h3>质量保障</h3>
+          <p>代码审查、自动化测试、持续集成，确保交付高质量代码。</p>
+          <div class="tags">
+            <span>ESLint</span><span>Jest</span><span>CI/CD</span><span>Code Review</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cases">
+    <div class="container">
+      <div class="section-header">
+        <h2>精选案例</h2>
+        <p>我的一些代表性项目及其成果</p>
+      </div>
+      <div class="case-grid">
+        <article class="card case-card">
+          <span class="case-tag">Web Application</span>
+          <h3>企业官网重构</h3>
+          <p>为某科技公司重构官网，首屏加载速度提升 300%，转化率提升 45%。</p>
+        </article>
+        <article class="card case-card">
+          <span class="case-tag">SaaS</span>
+          <h3>SaaS 管理后台</h3>
+          <p>设计并开发 SaaS 管理后台，支持多租户与精细化权限管控。</p>
+        </article>
+        <article class="card case-card">
+          <span class="case-tag">E-commerce</span>
+          <h3>跨境电商平台</h3>
+          <p>构建多语言、多货币跨境电商平台，日均订单 1000+。</p>
+        </article>
+      </div>
+      <div class="section-cta">
+        <a href="/contact">查看方案 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>准备好启动您的项目了吗？</h2>
+      <p>免费咨询，获取专属方案与报价。</p>
+      <a href="/contact" class="btn btn-light">免费咨询 →</a>
+    </div>
+  </section>
+</BaseLayout>

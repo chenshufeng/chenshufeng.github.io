@@ -1,0 +1,31 @@
+---
+import SocialLinks from './SocialLinks.astro';
+const locale = Astro.props.locale || 'zh-CN';
+const isZh = locale === 'zh-CN';
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <b>YourName</b>
+        <p>{isZh ? '打造卓越数字体验。' : 'Crafting Digital Excellence.'}</p>
+      </div>
+      <div>
+        <b>{isZh ? '快速链接' : 'Quick Links'}</b>
+        <div style="display:flex;flex-direction:column;gap:0.4rem;">
+          <a href={isZh ? '/about' : '/en/about'}>{isZh ? '关于我' : 'About'}</a>
+          <a href={isZh ? '/services' : '/en/services'}>{isZh ? '服务' : 'Services'}</a>
+          <a href={isZh ? '/contact' : '/en/contact'}>{isZh ? '联系我们' : 'Contact'}</a>
+        </div>
+      </div>
+      <div>
+        <b>{isZh ? '联系方式' : 'Contact'}</b>
+        <p>hello@yourname.dev</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© {new Date().getFullYear()} YourName. {isZh ? '保留所有权利。' : 'All rights reserved.'}</span>
+    </div>
+  </div>
+</footer>

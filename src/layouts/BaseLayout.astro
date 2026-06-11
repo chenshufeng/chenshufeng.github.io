@@ -1,0 +1,79 @@
+---
+import '../styles/global.css';
+import { getTranslation } from '../utils/i18n';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+interface PageProps {
+  title: string;
+  description: string;
+  image?: string;
+}
+
+const { title, description, image } = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+
+const locale = (Astro.url.pathname.startsWith('/en') ? 'en' : 'zh-CN') as 'en' | 'zh-CN';
+const t = (key: string) => getTranslation(locale, key);
+
+const navItems = [
+  { label: t('nav.home'), href: locale === 'zh-CN' ? '/' : '/en' },
+  { label: t('nav.about'), href: locale === 'zh-CN' ? '/about' : '/en/about' },
+  { label: t('nav.services'), href: locale === 'zh-CN' ? '/services' : '/en/services' },
+  { label: t('nav.portfolio'), href: locale === 'zh-CN' ? '/projects' : '/en/projects' },
+  { label: t('nav.contact'), href: locale === 'zh-CN' ? '/contact' : '/en/contact' },
+];
+---
+
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="alternate" hreflang={locale} href={canonicalURL} />
+    <link rel="alternate" hreflang="x-default" href="https://yourname.dev/" />
+
+    <meta name="description" content={description} />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={image || 'https://yourname.dev/og.png'} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={image || 'https://yourname.dev/og.png'} />
+
+    <script type="application/ld+json" is:inline>
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "YourName",
+      "url": "https://yourname.dev",
+      "description": "{description}"
+    }
+    </script>
+
+    <title>{title}</title>
+
+    <style is:global>
+      @import '../styles/global.css';
+    </style>
+  </head>
+  <body class="min-h-screen bg-white antialiased">
+    <Nav items={navItems} />
+    <main>
+      <slot />
+    </main>
+    <Footer locale={locale} />
+  </body>
+</html>

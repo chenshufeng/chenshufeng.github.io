@@ -1,0 +1,62 @@
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getLocalizedPath, defaultLocale, getTranslation } from '../utils/i18n';
+
+interface Props {
+  locale: 'zh-CN' | 'en';
+}
+
+const { locale } = Astro.props;
+const t = (key: string) => getTranslation(locale, key);
+
+const currentPath = Astro.url.pathname;
+const isHome = currentPath === '/' || currentPath === '/en';
+const homePath = locale === defaultLocale ? '/' : '/en';
+const navItems = [
+  { key: 'home', path: homePath },
+  { key: 'about', path: getLocalizedPath('/about', locale) },
+  { key: 'services', path: getLocalizedPath('/services', locale) },
+  { key: 'portfolio', path: getLocalizedPath('/portfolio', locale) },
+  { key: 'testimonials', path: getLocalizedPath('/testimonials', locale) },
+  { key: 'contact', path: getLocalizedPath('/contact', locale) },
+];
+
+<BaseLayout
+  title={isHome ? "YourName | 全栈工程师" : `YourName | ${t('nav.' + (Astro.url.pathname.split('/').pop() || 'home'))}`}
+  description="全栈工程师，专注于为企业构建高性能、可扩展的现代 Web 应用。"
+>
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-lg border-b border-slate-200/60">
+    <nav class="container flex items-center justify-between h-16">
+      <a href={homePath} class="text-xl font-bold text-slate-900">
+        Your<span class="text-sky-500">Name</span>
+      </a>
+      <div class="hidden md:flex items-center gap-8">
+        {navItems.map((item) => (
+          <a
+            href={item.path}
+            class="text-sm font-medium text-slate-600 hover:text-sky-600 transition-colors"
+            class:list={{
+              'text-sky-600': currentPath === item.path || (item.key === 'home' && isHome),
+            }}
+          >
+            {t(`nav.${item.key}`)}
+          </a>
+        ))}
+      </div>
+      <div class="flex items-center gap-3">
+        <a
+          href={locale === 'zh-CN' ? '/en' + currentPath : currentPath.replace('/en', '')}
+          class="text-sm font-medium px-3 py-1.5 rounded-md bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors"
+        >
+          {locale === 'zh-CN' ? 'EN' : '中文'}
+        </a>
+        <a
+          href={getLocalizedPath('/contact', locale)}
+          class="btn btn-primary text-sm hidden sm:inline-flex"
+        >
+          {locale === 'zh-CN' ? '开始合作' : 'Get Started'}
+        </a>
+      </div>
+    </nav>
+  </header>
+</BaseLayout>

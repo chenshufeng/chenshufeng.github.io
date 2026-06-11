@@ -1,0 +1,35 @@
+---
+import Snippet from '../components/Snippet.astro';
+
+interface Props {
+  title?: string;
+  locale?: 'zh' | 'en';
+  aboutPath?: string;
+  contactPath?: string;
+}
+
+const { title = '', locale = 'zh', aboutPath = '/about', contactPath = '/contact' } = Astro.props;
+
+const isZh = locale === 'zh';
+---
+
+<html lang={isZh ? 'zh-CN' : 'en'}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title || 'My Astro Site'}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="/" class="logo">Astro</a>
+        <a href={aboutPath}>About</a>
+        <a href={contactPath}>Contact</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <slot />
+    </main>
+  </body>
+</html>

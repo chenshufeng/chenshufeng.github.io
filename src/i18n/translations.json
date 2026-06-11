@@ -1,0 +1,436 @@
+{
+  "zh-CN": {
+    "nav": {
+      "home": "首页",
+      "about": "关于我",
+      "services": "服务",
+      "portfolio": "案例",
+      "testimonials": "客户评价",
+      "faq": "常见问题",
+      "contact": "联系我们"
+    },
+    "home": {
+      "heroTitle": "打造卓越数字体验",
+      "heroSubtitle": "我是陈树锋，一名全栈工程师，专注于为企业构建高性能、可扩展的现代 Web 应用。",
+      "heroCta": "开始合作",
+      "heroCtaSecondary": "了解更多",
+      "features": {
+        "title": "我的核心优势",
+        "performance": {
+          "title": "极致性能",
+          "description": "专注于性能优化，确保每个项目都能获得 90+ 的 Lighthouse 评分。"
+        },
+        "modernStack": {
+          "title": "现代技术栈",
+          "description": "熟练运用 React、Next.js、Rust、Node.js 等前沿技术。"
+        },
+        "scalable": {
+          "title": "高可扩展性",
+          "description": "从架构设计到代码实现，确保系统能够随业务增长而扩展。"
+        },
+        "bestPractices": {
+          "title": "最佳实践",
+          "description": "遵循行业最佳实践，代码质量高，可维护性强。"
+        }
+      }
+    },
+    "about": {
+      "title": "关于我",
+      "subtitle": "专注于技术创业和个人品牌打造",
+      "intro": "我是一名拥有 5 年以上经验的全栈工程师，曾任职于国内外多家科技公司。我热衷于将复杂的技术问题转化为优雅的解决方案，帮助客户实现业务目标。",
+      "stats": {
+        "projects": "50+",
+        "projectsLabel": "完成项目",
+        "experience": "5+",
+        "experienceLabel": "年经验",
+        "clients": "30+",
+        "clientsLabel": "满意客户",
+        "caffeine": "∞",
+        "caffeineLabel": "杯咖啡"
+      },
+      "values": {
+        "title": "我的价值观",
+        "quality": {
+          "title": "追求卓越",
+          "description": "不满足于“能用”，追求“好用”和“易用”。"
+        },
+        "transparency": {
+          "title": "透明沟通",
+          "description": "定期同步进度，确保每个环节都在掌控之中。"
+        },
+        "innovation": {
+          "title": "持续创新",
+          "description": "不断学习新技术，为客户提供最优解决方案。"
+        }
+      }
+    },
+    "services": {
+      "title": "我的服务",
+      "subtitle": "一站式数字解决方案",
+      "webDevelopment": {
+        "title": "Web 开发",
+        "description": "从企业官网到复杂的 Web 应用，提供从前端到后端的全栈开发服务。",
+        "features": [
+          "响应式设计",
+          "SEO 优化",
+          "高性能",
+          "可访问性 (a11y)"
+        ]
+      },
+      "consulting": {
+        "title": "技术咨询",
+        "description": "针对您的业务需求，提供技术选型、架构设计和优化建议。",
+        "features": [
+          "技术选型评估",
+          "架构设计",
+          "性能优化",
+          "代码审查"
+        ]
+      },
+      "maintenance": {
+        "title": "运维与维护",
+        "description": "确保您的网站稳定运行，持续优化性能和安全性。",
+        "features": [
+          "安全更新",
+          "性能监控",
+          "容灾备份",
+          "技术支持"
+        ]
+      }
+    },
+    "portfolio": {
+      "title": "精选案例",
+      "subtitle": "我的一些代表性项目",
+      "filterAll": "全部",
+      "filterWeb": "网站",
+      "filterApp": "应用",
+      "filterEcommerce": "电商",
+      "items": [
+        {
+          "title": "企业官网重构",
+          "category": "Web Development",
+          "description": "为某科技公司重构官网，提升加载速度 300%，转化率提升 45%。"
+        },
+        {
+          "title": "SaaS 管理后台",
+          "category": "Web Application",
+          "description": "设计并开发了一套 SaaS 管理后台，支持多租户和精细化权限管理。"
+        },
+        {
+          "title": "跨境电商平台",
+          "category": "E-commerce",
+          "description": "构建了支持多语言、多货币的跨境电商平台，日均订单量超过 1000。"
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "客户评价",
+      "subtitle": "听听他们怎么说",
+      "items": [
+        {
+          "content": "陈树锋的技术能力非常出色，不仅按时交付了高质量的代码，还主动提出了很多优化建议。合作非常愉快！",
+          "author": "张总",
+          "position": "某科技公司 CEO"
+        },
+        {
+          "content": "专业、高效、沟通顺畅。他为我们打造的网站不仅美观，性能也非常出色，客户反馈非常好。",
+          "author": "李经理",
+          "position": "某电商平台运营总监"
+        },
+        {
+          "content": "无论是技术实力还是项目管理能力都非常优秀，是值得信赖的长期合作伙伴。",
+          "author": "王总监",
+          "position": "某企业数字化负责人"
+        }
+      ]
+    },
+    "faq": {
+      "title": "常见问题",
+      "subtitle": "快速了解服务详情",
+      "q1": {
+        "question": "一个项目通常需要多长时间？",
+        "answer": "项目周期取决于规模和复杂度。简单企业官网通常 2-4 周，复杂的 Web 应用可能需要 2-3 个月。我们会在项目启动前提供详细的时间评估。"
+      },
+      "q2": {
+        "question": "你们提供售后支持吗？",
+        "answer": "是的，我们提供 30 天免费 bug 修复期，之后可以选择按月订阅维护计划，包括安全更新、性能优化和技术支持。"
+      },
+      "q3": {
+        "question": "技术栈如何选择？",
+        "answer": "我们会根据您的具体需求、团队技术能力和长期维护成本来推荐最合适的技术栈，确保投入产出最大化。"
+      },
+      "q4": {
+        "question": "如何保证项目质量？",
+        "answer": "我们采用敏捷开发流程，每个迭代都会进行代码审查、自动化测试和性能评估，确保交付质量。"
+      }
+    },
+    "contact": {
+      "title": "联系我们",
+      "subtitle": "让我们聊聊您的项目",
+      "info": {
+        "title": "联系信息",
+        "email": "邮箱",
+        "phone": "电话",
+        "location": "地址"
+      },
+      "form": {
+        "name": "姓名 *",
+        "email": "邮箱 *",
+        "phone": "电话",
+        "projectType": "项目类型",
+        "budget": "预算范围",
+        "message": "项目描述 *",
+        "submit": "发送消息",
+        "sending": "发送中...",
+        "successTitle": "消息已发送！",
+        "successMessage": "感谢您的留言，我会尽快回复您。"
+      },
+      "projectTypes": {
+        "select": "请选择项目类型",
+        "website": "企业官网",
+        "webApp": "Web 应用",
+        "ecommerce": "电商平台",
+        "consulting": "技术咨询",
+        "other": "其他"
+      },
+      "budgetRanges": {
+        "select": "请选择预算范围",
+        "small": "5万以下",
+        "medium": "5万-15万",
+        "large": "15万-50万",
+        "enterprise": "50万以上",
+        "undecided": "待定"
+      }
+    },
+    "footer": {
+      "tagline": "打造卓越数字体验",
+      "rights": "保留所有权利。",
+      "quickLinks": "快速链接",
+      "social": "社交媒体",
+      "backToTop": "返回顶部"
+    },
+    "common": {
+      "learnMore": "了解更多",
+      "getStarted": "开始使用",
+      "readMore": "阅读更多",
+      "viewAll": "查看全部"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "portfolio": "Portfolio",
+      "testimonials": "Testimonials",
+      "faq": "FAQ",
+      "contact": "Contact"
+    },
+    "home": {
+      "heroTitle": "Crafting Digital Excellence",
+      "heroSubtitle": "I'm Chen Shufeng, a full-stack engineer specializing in building high-performance, scalable modern web applications for businesses.",
+      "heroCta": "Start a Project",
+      "heroCtaSecondary": "Learn More",
+      "features": {
+        "title": "Core Advantages",
+        "performance": {
+          "title": "Peak Performance",
+          "description": "Focused on performance optimization, ensuring 90+ Lighthouse scores for every project."
+        },
+        "modernStack": {
+          "title": "Modern Tech Stack",
+          "description": "Proficient in cutting-edge technologies like React, Next.js, Rust, and Node.js."
+        },
+        "scalable": {
+          "title": "High Scalability",
+          "description": "From architecture design to implementation, ensuring systems scale with your business growth."
+        },
+        "bestPractices": {
+          "title": "Best Practices",
+          "description": "Following industry best practices with high code quality and maintainability."
+        }
+      }
+    },
+    "about": {
+      "title": "About Me",
+      "subtitle": "Focused on tech entrepreneurship and personal brand building",
+      "intro": "I'm a full-stack engineer with 5+ years of experience, having worked at multiple domestic and international tech companies. I'm passionate about transforming complex technical challenges into elegant solutions that help clients achieve their business goals.",
+      "stats": {
+        "projects": "50+",
+        "projectsLabel": "Projects",
+        "experience": "5+",
+        "experienceLabel": "Years Exp",
+        "clients": "30+",
+        "clientsLabel": "Happy Clients",
+        "caffeine": "∞",
+        "caffeineLabel": "Cups of Coffee"
+      },
+      "values": {
+        "title": "My Values",
+        "quality": {
+          "title": "Pursuit of Excellence",
+          "description": "Not satisfied with 'it works', striving for 'it's great' and 'it's delightful'."
+        },
+        "transparency": {
+          "title": "Transparent Communication",
+          "description": "Regular progress updates to ensure everything is under control."
+        },
+        "innovation": {
+          "title": "Continuous Innovation",
+          "description": "Continuously learning new technologies to provide optimal solutions."
+        }
+      }
+    },
+    "services": {
+      "title": "My Services",
+      "subtitle": "One-stop digital solutions",
+      "webDevelopment": {
+        "title": "Web Development",
+        "description": "From corporate websites to complex web applications, providing full-stack development services from frontend to backend.",
+        "features": [
+          "Responsive Design",
+          "SEO Optimization",
+          "High Performance",
+          "Accessibility (a11y)"
+        ]
+      },
+      "consulting": {
+        "title": "Tech Consulting",
+        "description": "Providing technology selection, architecture design, and optimization advice tailored to your business needs.",
+        "features": [
+          "Tech Stack Evaluation",
+          "Architecture Design",
+          "Performance Optimization",
+          "Code Review"
+        ]
+      },
+      "maintenance": {
+        "title": "Maintenance",
+        "description": "Ensuring your website runs smoothly with continuous performance and security optimization.",
+        "features": [
+          "Security Updates",
+          "Performance Monitoring",
+          "Backup & Recovery",
+          "Tech Support"
+        ]
+      }
+    },
+    "portfolio": {
+      "title": "Featured Work",
+      "subtitle": "Some of my representative projects",
+      "filterAll": "All",
+      "filterWeb": "Website",
+      "filterApp": "App",
+      "filterEcommerce": "E-commerce",
+      "items": [
+        {
+          "title": "Corporate Website Redesign",
+          "category": "Web Development",
+          "description": "Redesigned a tech company website, improving load speed by 300% and conversion rate by 45%."
+        },
+        {
+          "title": "SaaS Admin Dashboard",
+          "category": "Web Application",
+          "description": "Designed and developed a SaaS admin dashboard with multi-tenant and fine-grained permission management."
+        },
+        {
+          "title": "Cross-border E-commerce Platform",
+          "category": "E-commerce",
+          "description": "Built a multi-language, multi-currency cross-border e-commerce platform with 1000+ daily orders."
+        }
+      ]
+    },
+    "testimonials": {
+      "title": "Testimonials",
+      "subtitle": "What my clients say",
+      "items": [
+        {
+          "content": "Chen Shufeng's technical skills are outstanding. Not only did he deliver high-quality code on time, but he also proactively provided many optimization suggestions. Great collaboration!",
+          "author": "Mr. Zhang",
+          "position": "CEO, Tech Company"
+        },
+        {
+          "content": "Professional, efficient, and communicative. The website he built for us is not only beautiful but also performs excellently. Customer feedback has been very positive.",
+          "author": "Manager Li",
+          "position": "Ops Director, E-commerce Platform"
+        },
+        {
+          "content": "Excellent in both technical skills and project management. A trusted long-term partner worth recommending.",
+          "author": "Director Wang",
+          "position": "Digitalization Head, Enterprise"
+        }
+      ]
+    },
+    "faq": {
+      "title": "FAQ",
+      "subtitle": "Quick service details",
+      "q1": {
+        "question": "How long does a typical project take?",
+        "answer": "Project duration depends on scope and complexity. Simple corporate websites typically take 2-4 weeks, while complex web applications may take 2-3 months. We provide detailed time estimates before project kickoff."
+      },
+      "q2": {
+        "question": "Do you provide after-sales support?",
+        "answer": "Yes, we offer a 30-day free bug fix period. After that, you can choose a monthly maintenance plan including security updates, performance optimization, and technical support."
+      },
+      "q3": {
+        "question": "How do you choose the technology stack?",
+        "answer": "We recommend the most suitable tech stack based on your specific needs, team capabilities, and long-term maintenance costs to maximize ROI."
+      },
+      "q4": {
+        "question": "How do you ensure project quality?",
+        "answer": "We use agile development with code reviews, automated testing, and performance evaluations at each iteration to ensure delivery quality."
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Let's talk about your project",
+      "info": {
+        "title": "Contact Info",
+        "email": "Email",
+        "phone": "Phone",
+        "location": "Location"
+      },
+      "form": {
+        "name": "Full Name *",
+        "email": "Email *",
+        "phone": "Phone",
+        "projectType": "Project Type",
+        "budget": "Budget Range",
+        "message": "Project Description *",
+        "submit": "Send Message",
+        "sending": "Sending...",
+        "successTitle": "Message Sent!",
+        "successMessage": "Thank you for reaching out. I'll get back to you soon."
+      },
+      "projectTypes": {
+        "select": "Select project type",
+        "website": "Corporate Website",
+        "webApp": "Web Application",
+        "ecommerce": "E-commerce",
+        "consulting": "Consulting",
+        "other": "Other"
+      },
+      "budgetRanges": {
+        "select": "Select budget range",
+        "small": "Under $7,000",
+        "medium": "$7,000 - $22,000",
+        "large": "$22,000 - $75,000",
+        "enterprise": "$75,000+",
+        "undecided": "Undecided"
+      }
+    },
+    "footer": {
+      "tagline": "Crafting Digital Excellence",
+      "rights": "All rights reserved.",
+      "quickLinks": "Quick Links",
+      "social": "Social Media",
+      "backToTop": "Back to Top"
+    },
+    "common": {
+      "learnMore": "Learn More",
+      "getStarted": "Get Started",
+      "readMore": "Read More",
+      "viewAll": "View All"
+    }
+  }
+}

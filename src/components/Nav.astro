@@ -1,0 +1,24 @@
+---
+const props = Astro.props;
+const items = props.items || [];
+const currentPath = Astro.url.pathname;
+---
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="/" class="logo">Your<span>Name</span></a>
+    <div class="links">
+      {items.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            'nav-link',
+            { 'nav-link-active': currentPath === item.href }
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+    </div>
+  </nav>
+</header>

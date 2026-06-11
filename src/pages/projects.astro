@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { getCollection } from 'astro:content';
+
+const projects = await getCollection('projects');
+---
+
+<BaseLayout
+  title="案例展示 | YourName"
+  description="我的开源项目与技术作品展示"
+>
+
+  <section style="padding:6rem 0 3rem;">
+    <div class="container">
+      <h1 style="font-size:2.5rem;font-weight:800;margin-bottom:0.75rem;">精选案例</h1>
+      <p style="color:var(--color-text-muted);font-size:1.1rem;max-width:600px;">
+        我的一些代表性项目及其成果，涵盖企业官网、SaaS 系统和电商平台。
+      </p>
+    </div>
+  </section>
+
+  <section style="padding:2rem 0 5rem;">
+    <div class="container">
+      {projects.length === 0 ? (
+        <p style="color:var(--color-text-muted);">项目正在准备中，敬请期待...</p>
+      ) : (
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;">
+          {projects.map((project) => (
+            <ProjectCard project={project} />
+          ))}
+        </div>
+      )}
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container">
+      <h2>想了解某个项目的技术细节？</h2>
+      <p>欢迎咨询，我可以分享架构设计和技术选型的考量。</p>
+      <a href="/contact" class="btn btn-light">预约咨询 →</a>
+    </div>
+  </section>
+</BaseLayout>
